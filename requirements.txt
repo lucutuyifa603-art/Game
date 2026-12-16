@@ -1,2 +1,5 @@
 pyTelegramBotAPI
-Telethon
+telethon
+Pillow
+pytz
+cryptg

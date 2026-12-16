@@ -1,6 +1,5 @@
+pycache/
+*.pyc
 .env
 *.session
-__pycache__/
-*.pyc
-.vscode/
-.idea/
+self_data.json
